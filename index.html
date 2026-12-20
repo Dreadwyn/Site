@@ -73,6 +73,7 @@
       color: var(--text-primary);
       font-family: var(--font-sans);
       -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
     }
 
     body {
@@ -80,7 +81,8 @@
       color: var(--text-primary);
       font-size: 15px;
       line-height: 1.55;
-      overflow-x: hidden;
+      overflow-x: clip;
+      width: 100%;
     }
 
     a { color: inherit; text-decoration: none; }
@@ -96,7 +98,10 @@
       width: 100%;
       max-width: 1240px;
       margin: 0 auto;
-      padding: 0 var(--space-6);
+      padding: 0 var(--space-4);
+    }
+    @media (min-width: 640px) {
+      .container { padding: 0 var(--space-6); }
     }
     @media (min-width: 1024px) {
       .container { padding: 0 var(--space-8); }
@@ -301,7 +306,7 @@
     /* Live stats row (numbers only per unslop) */
     .stats-row {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: var(--space-4);
       padding-top: var(--space-6);
       border-top: 1px solid var(--border-hairline);
@@ -421,6 +426,11 @@
       display: flex;
       align-items: center;
       gap: var(--space-2);
+      width: 100%;
+      min-width: 0;
+    }
+    @media (min-width: 900px) {
+      .toolbar-right { width: auto; }
     }
     .search-wrap {
       position: relative;
@@ -476,28 +486,35 @@
        ===================================================================== */
     .projects-grid {
       display: grid;
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: var(--space-4);
     }
     @media (min-width: 680px) {
-      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+      .projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (min-width: 1080px) {
-      .projects-grid { grid-template-columns: repeat(3, 1fr); }
+      .projects-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     }
 
     .card {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       text-align: left;
-      padding: var(--space-5);
+      padding: var(--space-4);
       border-radius: var(--r-card);
       background-color: var(--bg-card);
       border: 1px solid var(--border-hairline);
       gap: var(--space-4);
       transition: background-color var(--dur-fast) var(--ease),
                   border-color var(--dur-fast) var(--ease);
+    }
+    @media (min-width: 640px) {
+      .card { padding: var(--space-5); }
     }
     .card:hover {
       background-color: #1e1e21;
@@ -567,6 +584,8 @@
       line-height: 1.5;
     }
     .card-foot {
+      width: 100%;
+      min-width: 0;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -578,6 +597,8 @@
       color: var(--text-muted);
     }
     .card-stack {
+      min-width: 0;
+      flex: 1;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
@@ -1796,7 +1817,7 @@
             <div class="projects-grid">
               ${list.map((p) => `
                 <button type="button" class="card ${p.featured && activeFilter === 'all' && !searchQuery ? 'featured' : ''}" data-open="${p.id}">
-                  <div style="display: flex; flex-direction: column; gap: 14px; width: 100%;">
+                  <div style="display: flex; flex-direction: column; gap: 14px; width: 100%; min-width: 0;">
                     ${p.thumb ? `<div class="card-thumb"><img src="${p.thumb}" alt="${p.title[lang]}" /></div>` : ''}
                     <div class="card-top">
                       <span class="status-pill"><span class="dot ${p.dot}"></span>${p.status[lang]}</span>
