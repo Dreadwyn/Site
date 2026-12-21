@@ -1444,42 +1444,113 @@
             ru: 'Запустить прокси-воркер и вывести графики трендов PM2.5.',
             en: 'Deploy the proxy worker and ship PM2.5 trend charts.'
           },
-          stack: 'JS · OpenAQ v3 · Cloudflare Workers',
-          date: '2026-12'
+          stack: 'JS · Tailwind CSS · OpenAQ v3 · Cloudflare Workers',
+          date: '2026-12',
+          repoUrl: 'https://github.com/Dreadwyn/AirPulsev2'
         },
         {
           id: 'calltimer',
           idx: '07',
           featured: false,
-          filter: ['progress', 'games'],
-          dot: 'dot-dev',
-          status: { ru: 'Альфа · отладка', en: 'Alpha · debugging' },
+          filter: ['progress'],
+          dot: 'dot-review',
+          status: { ru: 'v5.0 · релиз на площадках', en: 'v5.0 · store release' },
           category: { ru: 'Android-утилита', en: 'Android app' },
-          title: { ru: 'CallTimer Pro', en: 'CallTimer Pro' },
+          title: { ru: 'CallTimer', en: 'CallTimer' },
           summary: {
-            ru: 'Kotlin-приложение для автоматического завершения звонков по таймеру в WhatsApp, Telegram, Discord и обычной сети.',
-            en: 'Kotlin utility to auto-end WhatsApp, Telegram, Discord, and cellular calls on a timer.'
+            ru: 'Kotlin-приложение для автоматического завершения звонков по таймеру в WhatsApp, Telegram, Discord и обычной сети. В v5.0 — новый дизайн Studio Deck и 4 темы.',
+            en: 'Kotlin utility to auto-end WhatsApp, Telegram, Discord, and cellular calls on a timer. v5.0 adds Studio Deck UI and 4 themes.'
           },
           highlights: {
             ru: [
-              'Использует NotificationListenerService и SCHEDULE_EXACT_ALARM',
-              'Собирается прямо на смартфоне в CodeAssist под Xiaomi HyperOS'
+              'Чистый Android SDK без внешних зависимостей',
+              'NotificationListenerService и SCHEDULE_EXACT_ALARM',
+              'Подписанные APK-сборки через GitHub Actions и CodeAssist'
             ],
             en: [
-              'Uses NotificationListenerService and SCHEDULE_EXACT_ALARM',
-              'Built directly on-device in CodeAssist for Xiaomi HyperOS'
+              'Pure Android SDK with zero external dependencies',
+              'NotificationListenerService and SCHEDULE_EXACT_ALARM',
+              'Signed release APKs via GitHub Actions and CodeAssist'
             ]
           },
           next: {
-            ru: 'Отладить распознавание кнопки сброса в уведомлениях.',
-            en: 'Fix hang-up button matching and listener rebinding.'
+            ru: 'Опубликовать релизную сборку в RuStore и Xiaomi GetApps.',
+            en: 'Publish the release build to RuStore and Xiaomi GetApps.'
           },
-          stack: 'Kotlin · Android SDK · HyperOS',
-          date: '2026-12'
+          stack: 'Kotlin · Android SDK · GitHub Actions',
+          date: '2026-12',
+          liveUrl: 'https://dreadwyn.github.io/sleep-call-tools/',
+          repoUrl: 'https://github.com/Dreadwyn/CallTimer'
+        },
+        {
+          id: 'sleepoff',
+          idx: '08',
+          featured: false,
+          filter: ['progress'],
+          dot: 'dot-review',
+          status: { ru: 'v1.0 · релиз на площадках', en: 'v1.0 · store release' },
+          category: { ru: 'Android-утилита', en: 'Android app' },
+          title: { ru: 'SleepOff', en: 'SleepOff' },
+          summary: {
+            ru: 'Android-таймер сна: ставит на паузу TikTok, YouTube, Instagram, Twitch и музыку, сворачивает приложение и выключает экран по таймеру или автосну.',
+            en: 'Android sleep timer that pauses TikTok, YouTube, Instagram, Twitch, and music, minimizes the app, and locks the screen via timer or auto-sleep.'
+          },
+          highlights: {
+            ru: [
+              'Два режима: таймер 1–720 мин и автосон по отсутствию касаний',
+              'AccessibilityService без чтения текста с экрана',
+              'Чистый Android SDK и подписанные APK через GitHub Actions'
+            ],
+            en: [
+              'Two modes: 1–720 min timer and inactivity auto-sleep',
+              'AccessibilityService without reading screen text',
+              'Pure Android SDK with signed APKs via GitHub Actions'
+            ]
+          },
+          next: {
+            ru: 'Завершить публикацию v1.0 в RuStore и Xiaomi GetApps.',
+            en: 'Complete v1.0 launch on RuStore and Xiaomi GetApps.'
+          },
+          stack: 'Kotlin · Android SDK · GitHub Actions',
+          date: '2026-12',
+          liveUrl: 'https://dreadwyn.github.io/sleep-call-tools/',
+          repoUrl: 'https://github.com/Dreadwyn/SleepOff'
+        },
+        {
+          id: 'sleep-call-tools',
+          idx: '09',
+          featured: false,
+          filter: ['live', 'landings'],
+          dot: 'dot-live',
+          status: { ru: 'Живой сайт', en: 'Live site' },
+          category: { ru: 'Лендинг', en: 'Landing page' },
+          title: { ru: 'CallTimer & SleepOff — сайт', en: 'CallTimer & SleepOff — Site' },
+          summary: {
+            ru: 'Лендинг и страница политики конфиденциальности для Android-приложений CallTimer и SleepOff.',
+            en: 'Product landing page and privacy policy site for the CallTimer and SleepOff Android utilities.'
+          },
+          highlights: {
+            ru: [
+              'Опубликован на GitHub Pages с отдельной страницей privacy.html',
+              'Прямые ссылки на приложения и описание работы разрешений'
+            ],
+            en: [
+              'Hosted on GitHub Pages with dedicated privacy.html',
+              'Clear overview of app features and permission usage'
+            ]
+          },
+          next: {
+            ru: 'Обновлять ссылки после выхода приложений в сторах.',
+            en: 'Add store badges once RuStore and GetApps listings go live.'
+          },
+          stack: 'HTML · CSS · GitHub Pages',
+          date: '2026-12',
+          liveUrl: 'https://dreadwyn.github.io/sleep-call-tools/',
+          repoUrl: 'https://github.com/Dreadwyn/sleep-call-tools'
         },
         {
           id: 'courier-app',
-          idx: '08',
+          idx: '10',
           featured: false,
           filter: ['progress'],
           dot: 'dot-dev',
@@ -1509,7 +1580,7 @@
         },
         {
           id: 'atelier-liniya',
-          idx: '09',
+          idx: '11',
           featured: false,
           filter: ['live', 'landings'],
           dot: 'dot-live',
@@ -1536,11 +1607,12 @@
           },
           stack: 'HTML · CSS · JS · GitHub Pages',
           date: '2026-09',
-          liveUrl: 'https://dreadwyn.github.io/atelier-liniya/'
+          liveUrl: 'https://dreadwyn.github.io/atelier-liniya/',
+          repoUrl: 'https://github.com/Dreadwyn/atelier-liniya'
         },
         {
           id: 'aether-pulse',
-          idx: '10',
+          idx: '12',
           featured: false,
           filter: ['live', 'landings'],
           dot: 'dot-live',
@@ -1567,11 +1639,12 @@
           },
           stack: 'Next.js · HTML · CSS · GitHub Pages',
           date: '2026-09',
-          liveUrl: 'https://dreadwyn.github.io/aether-pulse/'
+          liveUrl: 'https://dreadwyn.github.io/aether-pulse/',
+          repoUrl: 'https://github.com/Dreadwyn/aether-pulse'
         },
         {
           id: 'goryachaya-tarelka',
-          idx: '11',
+          idx: '13',
           featured: false,
           filter: ['live', 'landings'],
           dot: 'dot-live',
@@ -1598,28 +1671,29 @@
           },
           stack: 'HTML · CSS · JS · GitHub Pages',
           date: '2026-09',
-          liveUrl: 'https://dreadwyn.github.io/goryachaya-tarelka/'
+          liveUrl: 'https://dreadwyn.github.io/goryachaya-tarelka/',
+          repoUrl: 'https://github.com/Dreadwyn/goryachaya-tarelka'
         },
         {
           id: 'cafe-menu',
-          idx: '12',
+          idx: '14',
           featured: false,
-          filter: ['landings'],
-          dot: 'dot-concept',
-          status: { ru: 'Готовый макет', en: 'Completed mockup' },
-          category: { ru: 'Лендинг-меню', en: 'Menu mockup' },
-          title: { ru: 'Онлайн-меню для кафе', en: 'Cafe Digital Menu' },
+          filter: ['live', 'landings'],
+          dot: 'dot-live',
+          status: { ru: 'Живое демо', en: 'Live demo' },
+          category: { ru: 'Лендинг-меню', en: 'Menu demo' },
+          title: { ru: 'Ашлянфу №1 — онлайн-меню', en: 'Ashlanfu No. 1 — Digital Menu' },
           summary: {
-            ru: 'Мобильный демо-сайт цифрового меню, подготовленный для локального кафе в Бишкеке.',
-            en: 'Mobile-first digital menu demo website created for a local cafe in Bishkek.'
+            ru: 'Мобильный демо-сайт меню и онлайн-заказа для локального кафе «Ашлянфу №1» в Бишкеке.',
+            en: 'Mobile-first digital menu and online order demo site built for a local Bishkek cafe.'
           },
           highlights: {
             ru: [
-              'Быстрая загрузка со смартфона по QR-коду на столе',
+              'Развёрнут на Vercel с быстрой загрузкой по QR-коду со смартфона',
               'Отправлен заказчику в качестве рабочего превью'
             ],
             en: [
-              'Fast mobile loading designed for table QR scanning',
+              'Deployed on Vercel with fast mobile loading for QR menus',
               'Delivered to a local business owner as a live preview'
             ]
           },
@@ -1627,8 +1701,10 @@
             ru: 'Получить обратную связь и при необходимости подключить корзину.',
             en: 'Follow up with client feedback and optional cart flow.'
           },
-          stack: 'HTML · CSS · JS',
-          date: '2026-12'
+          stack: 'HTML · CSS · JS · Vercel',
+          date: '2026-12',
+          liveUrl: 'https://demo-site-ashlanfu.vercel.app',
+          repoUrl: 'https://github.com/Dreadwyn/Demo-site-ashlanfu'
         }
       ];
 
