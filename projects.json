@@ -9,15 +9,15 @@
     "status": "live",
     "live": "https://calcmint.cloud/",
     "repo": null,
-    "img": "calcmint",
+    "img": "calcmint-flagship",
     "stack": "HTML · CSS · JavaScript · Cloudflare Workers",
     "tag": {
       "en": "Financial calculators and multilingual tools",
       "ru": "Финансовые калькуляторы и многоязычные инструменты"
     },
     "summary": {
-      "en": "A published calculator platform with reusable page structures, localized interfaces and interactive calculations.",
-      "ru": "Работающая платформа калькуляторов с переиспользуемыми структурами страниц, локализацией и интерактивными расчётами."
+      "en": "A multilingual financial toolkit with private browser-side calculations, charts, export and reusable calculator pages.",
+      "ru": "Многоязычный финансовый сервис: приватные расчёты в браузере, графики, экспорт и отдельные страницы калькуляторов."
     },
     "points": [
       {
@@ -31,6 +31,68 @@
       {
         "en": "The expanded calculator catalog is in development; the current public version is live.",
         "ru": "Расширенный каталог в разработке; текущая версия опубликована."
+      }
+    ]
+  },
+  {
+    "id": "analytics",
+    "title": {
+      "en": "Tizmero",
+      "ru": "Tizmero"
+    },
+    "cat": "web",
+    "status": "demo",
+    "live": "https://tizmero.cloud/",
+    "repo": null,
+    "img": "tizmero-flagship",
+    "stack": "React · TypeScript · Capacitor · Supabase",
+    "tag": {
+      "en": "Revenue analytics for websites and apps",
+      "ru": "Аналитика доходов сайтов и приложений"
+    },
+    "summary": {
+      "en": "A public product for comparing advertising revenue across websites and applications. The live demo illustrates reporting with sample figures.",
+      "ru": "Публичный продукт для сравнения рекламных доходов сайтов и приложений. В открытом демо отчёты показаны на демонстрационных данных."
+    },
+    "points": [
+      {
+        "en": "Public landing page and interactive revenue demo, with AdSense and AdMob reporting workflows.",
+        "ru": "Публичный лендинг и интерактивное демо доходов, сценарии отчётов AdSense и AdMob."
+      },
+      {
+        "en": "React, TypeScript, shared web and mobile architecture. Demo amounts are examples, not real earnings.",
+        "ru": "React, TypeScript, общая архитектура веб- и мобильного интерфейса. Суммы демо являются примерами, а не реальным доходом."
+      }
+    ]
+  },
+  {
+    "id": "civic",
+    "title": {
+      "en": "Meikin",
+      "ru": "Meikin"
+    },
+    "cat": "web",
+    "status": "demo",
+    "live": "https://meikin.barsbek-16-09-04-z.workers.dev/",
+    "repo": null,
+    "img": "meikin-flagship",
+    "stack": "JavaScript · Cloudflare · Supabase · PWA",
+    "tag": {
+      "en": "Civic reporting and environmental monitoring",
+      "ru": "Городские обращения и экологический мониторинг"
+    },
+    "summary": {
+      "en": "An independent civic monitoring platform with a map of Bishkek, report categories and environmental analytics. The public prototype uses demo data.",
+      "ru": "Независимая платформа мониторинга городской среды с картой Бишкека, категориями обращений и экологической аналитикой. Публичный прототип использует демо-данные."
+    },
+    "points": [
+      {
+        "en": "Interactive map, report categories, district filters and environmental methodology.",
+        "ru": "Интерактивная карта, категории обращений, фильтрация по районам и методика мониторинга."
+      },
+      {
+        "en": "Public prototype uses demonstration data, not an official city rating or real reports.",
+        "ru": "Публичный прототип содержит демонстрационные данные, не официальный рейтинг города и не реальные обращения."
       }
     ]
   },
@@ -504,68 +566,6 @@
       {
         "en": "Private data and source remain unpublished.",
         "ru": "Личные данные и исходный код не публикуются."
-      }
-    ]
-  },
-  {
-    "id": "civic",
-    "title": {
-      "en": "Meikin",
-      "ru": "Meikin"
-    },
-    "cat": "web",
-    "status": "prototype",
-    "live": null,
-    "repo": null,
-    "img": null,
-    "stack": "JavaScript · Cloudflare · Supabase · PWA",
-    "tag": {
-      "en": "Civic reporting and environmental monitoring",
-      "ru": "Городские обращения и экологический мониторинг"
-    },
-    "summary": {
-      "en": "A web app prototype exploring maps, structured reports, moderation workflows and aggregated analytics.",
-      "ru": "Прототип веб-приложения с картой, структурированными обращениями, модерацией и агрегированной аналитикой."
-    },
-    "points": [
-      {
-        "en": "Map-based reporting, moderation lifecycle, mobile-friendly PWA.",
-        "ru": "Обращения на карте, цикл модерации, мобильная PWA."
-      },
-      {
-        "en": "Staging prototype; internal links and records not published.",
-        "ru": "Прототип на тестовой среде; внутренние ссылки и записи не публикуются."
-      }
-    ]
-  },
-  {
-    "id": "analytics",
-    "title": {
-      "en": "Tizmero",
-      "ru": "Tizmero"
-    },
-    "cat": "web",
-    "status": "prototype",
-    "live": null,
-    "repo": null,
-    "img": null,
-    "stack": "React · TypeScript · Capacitor · Supabase",
-    "tag": {
-      "en": "Website and app revenue analytics",
-      "ru": "Аналитика доходов сайтов и приложений"
-    },
-    "summary": {
-      "en": "A modular dashboard prototype for aggregating website and application revenue data.",
-      "ru": "Модульный прототип панели для агрегирования доходов сайтов и приложений."
-    },
-    "points": [
-      {
-        "en": "Shared web and mobile UI, platform connectors and reporting.",
-        "ru": "Общий веб- и мобильный интерфейс, коннекторы и отчёты."
-      },
-      {
-        "en": "Prototype; real financial connections and results not claimed.",
-        "ru": "Прототип; реальное подключение финансовых данных и результаты не заявляются."
       }
     ]
   },

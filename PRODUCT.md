@@ -1,3 +1,5 @@
 # Product
 
 Audience: prospective international and local clients. Goal: new public GitHub Pages portfolio with professional cases. Preserve existing public contact channels and languages. Private source URLs, personal projects, client data, employer materials, nonpublic financial data and unverified commercial outcomes are excluded; professional prototypes summarized without exposing internal details. English landing and Russian alternate. References from original project archive are preserved. Existing GitHub Pages and Vercel routes retained.
+
+Flagship screenshot provenance (2026-12-26): CalcMint compound-interest calculator: https://calcmint.cloud/ru/calculators/compound-interest/ (sample inputs); Tizmero: https://tizmero.cloud/ (public landing-page demo, EN and RU); Meikin: public Cloudflare deployment (EN and RU, explicitly marked demonstration data). No private user records or authenticated screens were captured. The requested Vercel URL was not available at capture time. All other archived project imagery retained.
