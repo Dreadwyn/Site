@@ -1,0 +1,665 @@
+[
+  {
+    "id": "calcmint",
+    "title": {
+      "en": "CalcMint",
+      "ru": "CalcMint"
+    },
+    "cat": "web",
+    "status": "live",
+    "live": "https://calcmint.cloud/",
+    "repo": null,
+    "img": "calcmint",
+    "stack": "HTML · CSS · JavaScript · Cloudflare Workers",
+    "tag": {
+      "en": "Financial calculators and multilingual tools",
+      "ru": "Финансовые калькуляторы и многоязычные инструменты"
+    },
+    "summary": {
+      "en": "A published calculator platform with reusable page structures, localized interfaces and interactive calculations.",
+      "ru": "Работающая платформа калькуляторов с переиспользуемыми структурами страниц, локализацией и интерактивными расчётами."
+    },
+    "points": [
+      {
+        "en": "Organized calculators into a browsable, multi-page catalog.",
+        "ru": "Организован каталог калькуляторов с отдельными страницами."
+      },
+      {
+        "en": "Responsive UI, technical SEO, custom domain and serverless API integration.",
+        "ru": "Адаптивный интерфейс, техническое SEO, собственный домен и серверная API-интеграция."
+      },
+      {
+        "en": "The expanded calculator catalog is in development; the current public version is live.",
+        "ru": "Расширенный каталог в разработке; текущая версия опубликована."
+      }
+    ]
+  },
+  {
+    "id": "techora",
+    "title": {
+      "en": "Techora",
+      "ru": "Techora"
+    },
+    "cat": "web",
+    "status": "source",
+    "live": null,
+    "repo": "https://github.com/Dreadwyn/techora",
+    "img": "techora",
+    "stack": "Astro · TypeScript · Markdown · Pagefind",
+    "tag": {
+      "en": "Structured technical knowledge base",
+      "ru": "Структурированная техническая база знаний"
+    },
+    "summary": {
+      "en": "A static-first troubleshooting platform that makes large collections of articles easy to navigate and search.",
+      "ru": "Платформа технических руководств со статической генерацией, навигацией и поиском."
+    },
+    "points": [
+      {
+        "en": "Reusable article layouts, content schemas and category navigation.",
+        "ru": "Шаблоны статей, схема контента и навигация по категориям."
+      },
+      {
+        "en": "Pagefind search, responsive components and light/dark themes.",
+        "ru": "Поиск Pagefind, адаптивные компоненты, светлая и тёмная темы."
+      },
+      {
+        "en": "Build-time content, link and SEO validation.",
+        "ru": "Проверка контента, ссылок и SEO при сборке."
+      }
+    ]
+  },
+  {
+    "id": "ashlanfu",
+    "title": {
+      "en": "Ashlanfu No. 1",
+      "ru": "Ashlanfu No. 1"
+    },
+    "cat": "business",
+    "status": "demo",
+    "live": "https://demo-site-ashlanfu.vercel.app/",
+    "repo": "https://github.com/Dreadwyn/Demo-site-ashlanfu",
+    "img": "ashlanfu",
+    "stack": "HTML · CSS · JavaScript · Vercel",
+    "tag": {
+      "en": "Mobile product menu and order flow",
+      "ru": "Мобильное меню и оформление заказа"
+    },
+    "summary": {
+      "en": "A digital menu concept for a Bishkek cafe, organized for quick browsing on phones.",
+      "ru": "Демо онлайн-меню для кафе в Бишкеке, удобное для быстрого просмотра с телефона."
+    },
+    "points": [
+      {
+        "en": "Product catalog with categorized items and pricing.",
+        "ru": "Каталог блюд с категориями и ценами."
+      },
+      {
+        "en": "Integrated WhatsApp order handoff.",
+        "ru": "Передача заказа в WhatsApp."
+      },
+      {
+        "en": "Public demo, not presented as a paid client engagement.",
+        "ru": "Публичное демо, не заявляется как оплаченный клиентский проект."
+      }
+    ]
+  },
+  {
+    "id": "aether",
+    "title": {
+      "en": "Aether Pulse",
+      "ru": "Aether Pulse"
+    },
+    "cat": "business",
+    "status": "demo",
+    "live": "https://dreadwyn.github.io/aether-pulse/",
+    "repo": "https://github.com/Dreadwyn/aether-pulse",
+    "img": "aether",
+    "stack": "HTML · CSS · JavaScript",
+    "tag": {
+      "en": "SaaS landing page concept",
+      "ru": "Концепт лендинга SaaS"
+    },
+    "summary": {
+      "en": "A product marketing template for analytics and task orchestration.",
+      "ru": "Маркетинговый шаблон для аналитики и оркестрации задач."
+    },
+    "points": [
+      {
+        "en": "Modular landing page sections and product positioning.",
+        "ru": "Модульные секции лендинга и позиционирование."
+      },
+      {
+        "en": "Responsive visual presentation; signup is a demo.",
+        "ru": "Адаптивная презентация; регистрация демонстрационная."
+      }
+    ]
+  },
+  {
+    "id": "atelier",
+    "title": {
+      "en": "Atelier Liniya",
+      "ru": "Atelier Liniya"
+    },
+    "cat": "business",
+    "status": "demo",
+    "live": "https://dreadwyn.github.io/atelier-liniya/",
+    "repo": "https://github.com/Dreadwyn/atelier-liniya",
+    "img": "atelier",
+    "stack": "HTML · CSS · JavaScript · GitHub Pages",
+    "tag": {
+      "en": "Service website and pricing",
+      "ru": "Сайт услуг и прайс-лист"
+    },
+    "summary": {
+      "en": "A tailoring and repair website concept with services, pricing and FAQs.",
+      "ru": "Концепт сайта ателье с услугами, ценами и частыми вопросами."
+    },
+    "points": [
+      {
+        "en": "Clear service categories, price structure, and inquiry calls to action.",
+        "ru": "Понятные категории услуг, структура цен и переход к заявке."
+      },
+      {
+        "en": "Responsive public demonstration.",
+        "ru": "Адаптивная публичная демонстрация."
+      }
+    ]
+  },
+  {
+    "id": "delivery",
+    "title": {
+      "en": "Goryachaya Tarelka",
+      "ru": "Goryachaya Tarelka"
+    },
+    "cat": "business",
+    "status": "demo",
+    "live": "https://dreadwyn.github.io/goryachaya-tarelka/",
+    "repo": "https://github.com/Dreadwyn/goryachaya-tarelka",
+    "img": "delivery",
+    "stack": "HTML · CSS · JavaScript",
+    "tag": {
+      "en": "Food delivery website",
+      "ru": "Сайт доставки еды"
+    },
+    "summary": {
+      "en": "A food-delivery landing and menu demonstration.",
+      "ru": "Демо лендинга и меню доставки еды."
+    },
+    "points": [
+      {
+        "en": "Catalog layout, cart interaction and service information.",
+        "ru": "Витрина, взаимодействие с корзиной и информация о доставке."
+      },
+      {
+        "en": "Prototype; order submission is not production-ready.",
+        "ru": "Прототип; отправка заказа не готова к рабочему использованию."
+      }
+    ]
+  },
+  {
+    "id": "krona",
+    "title": {
+      "en": "Krona",
+      "ru": "Krona"
+    },
+    "cat": "business",
+    "status": "concept",
+    "live": null,
+    "repo": null,
+    "img": "krona",
+    "stack": "HTML · CSS · JavaScript · SVG",
+    "tag": {
+      "en": "Modular pavilion configurator",
+      "ru": "Конфигуратор модульных павильонов"
+    },
+    "summary": {
+      "en": "An architectural landing page concept with model selection and interactive estimates.",
+      "ru": "Концепт архитектурного лендинга с выбором моделей и интерактивной сметой."
+    },
+    "points": [
+      {
+        "en": "Model switching, vector floor plans and price/area calculations.",
+        "ru": "Переключение моделей, векторные планировки, расчёт цены и площади."
+      },
+      {
+        "en": "Concept imagery, not photographs of a real installation.",
+        "ru": "Концептуальные изображения, не фотографии реализованного объекта."
+      }
+    ]
+  },
+  {
+    "id": "airpulse",
+    "title": {
+      "en": "AirPulse",
+      "ru": "AirPulse"
+    },
+    "cat": "web",
+    "status": "dev",
+    "live": null,
+    "repo": "https://github.com/Dreadwyn/AirPulsev2",
+    "img": null,
+    "stack": "JavaScript · OpenAQ · Cloudflare Workers",
+    "tag": {
+      "en": "Air-quality monitoring",
+      "ru": "Мониторинг качества воздуха"
+    },
+    "summary": {
+      "en": "A city air-quality data project focused on Bishkek and international comparison.",
+      "ru": "Проект мониторинга воздуха с фокусом на Бишкек и сравнение городов."
+    },
+    "points": [
+      {
+        "en": "OpenAQ data integration and proxy separation.",
+        "ru": "Интеграция данных OpenAQ и отдельный прокси."
+      },
+      {
+        "en": "AirPulse and its v2 codebase are one product family; still in development.",
+        "ru": "AirPulse и v2 — одно семейство продукта; разработка продолжается."
+      }
+    ]
+  },
+  {
+    "id": "training",
+    "title": {
+      "en": "Operator Training",
+      "ru": "Тренажёр оператора"
+    },
+    "cat": "tools",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "HTML · CSS · JavaScript",
+    "tag": {
+      "en": "Practice, quizzes and spaced repetition",
+      "ru": "Практика, тесты и интервальное повторение"
+    },
+    "summary": {
+      "en": "An interactive learning tool with recipe recall, category quizzes, progress tracking and two-person practice.",
+      "ru": "Интерактивный тренажёр с запоминанием составов, тестами по категориям, прогрессом и тренировкой вдвоём."
+    },
+    "points": [
+      {
+        "en": "Multiple choice, ingredient selection and typed-answer practice.",
+        "ru": "Выбор ответа, подбор ингредиентов, ввод ответа."
+      },
+      {
+        "en": "Spaced review and local progress storage; personal learning project.",
+        "ru": "Интервальные повторения и локальный прогресс; личный учебный проект."
+      }
+    ]
+  },
+  {
+    "id": "calltimer",
+    "title": {
+      "en": "CallTimer",
+      "ru": "CallTimer"
+    },
+    "cat": "mobile",
+    "status": "source",
+    "live": null,
+    "repo": "https://github.com/Dreadwyn/CallTimer",
+    "img": null,
+    "stack": "Kotlin · Android SDK · GitHub Actions",
+    "tag": {
+      "en": "Android call timer",
+      "ru": "Таймер звонков Android"
+    },
+    "summary": {
+      "en": "A native Android utility designed to end calls after a user-selected time.",
+      "ru": "Нативная Android-утилита для завершения звонков по заданному таймеру."
+    },
+    "points": [
+      {
+        "en": "Native notification integrations and timer controls.",
+        "ru": "Интеграция с уведомлениями и управление таймером."
+      },
+      {
+        "en": "Source available; current store availability is not claimed.",
+        "ru": "Исходный код доступен; публикация в магазине не заявляется."
+      }
+    ]
+  },
+  {
+    "id": "sleepoff",
+    "title": {
+      "en": "SleepOff",
+      "ru": "SleepOff"
+    },
+    "cat": "mobile",
+    "status": "source",
+    "live": null,
+    "repo": "https://github.com/Dreadwyn/SleepOff",
+    "img": null,
+    "stack": "Kotlin · Android SDK · GitHub Actions",
+    "tag": {
+      "en": "Android sleep timer",
+      "ru": "Таймер сна Android"
+    },
+    "summary": {
+      "en": "A native timer prototype for pausing media and managing screen state.",
+      "ru": "Нативный таймер для паузы воспроизведения и управления состоянием экрана."
+    },
+    "points": [
+      {
+        "en": "Timer and inactivity modes with Android permission handling.",
+        "ru": "Режимы таймера и бездействия с обработкой разрешений Android."
+      },
+      {
+        "en": "Source project; distribution to stores is not claimed.",
+        "ru": "Проект с исходным кодом; наличие в магазинах не заявляется."
+      }
+    ]
+  },
+  {
+    "id": "tools",
+    "title": {
+      "en": "Sleep & Call Tools",
+      "ru": "Sleep & Call Tools"
+    },
+    "cat": "business",
+    "status": "live",
+    "live": "https://dreadwyn.github.io/sleep-call-tools/",
+    "repo": "https://github.com/Dreadwyn/sleep-call-tools",
+    "img": "tools",
+    "stack": "HTML · CSS · GitHub Pages",
+    "tag": {
+      "en": "Product and privacy site",
+      "ru": "Сайт продуктов и политики конфиденциальности"
+    },
+    "summary": {
+      "en": "A public companion website for native Android timer utilities.",
+      "ru": "Публичный сайт двух Android-утилит."
+    },
+    "points": [
+      {
+        "en": "Product feature pages and an explanation of permissions.",
+        "ru": "Описание функций и необходимых разрешений."
+      },
+      {
+        "en": "Privacy information and deployment via GitHub Pages.",
+        "ru": "Информация о конфиденциальности и публикация на GitHub Pages."
+      }
+    ]
+  },
+  {
+    "id": "shiori",
+    "title": {
+      "en": "Shiori",
+      "ru": "Shiori"
+    },
+    "cat": "web",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "HTML · CSS · JavaScript · Express",
+    "tag": {
+      "en": "Reading platform",
+      "ru": "Платформа чтения"
+    },
+    "summary": {
+      "en": "An editorial prototype for browsing manga, novels and books.",
+      "ru": "Редакционный прототип для просмотра манги, новелл и книг."
+    },
+    "points": [
+      {
+        "en": "Multi-page reading interface and modular data/UI structure.",
+        "ru": "Многостраничный интерфейс чтения и разделение данных и UI."
+      },
+      {
+        "en": "Prototype, persistent storage not represented as finished.",
+        "ru": "Прототип; постоянное хранилище не заявляется завершённым."
+      }
+    ]
+  },
+  {
+    "id": "dontpress",
+    "title": {
+      "en": "DO NOT PRESS",
+      "ru": "DO NOT PRESS"
+    },
+    "cat": "mobile",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "HTML5 · JavaScript · Game SDKs",
+    "tag": {
+      "en": "Browser game prototype",
+      "ru": "Прототип браузерной игры"
+    },
+    "summary": {
+      "en": "A lightweight interactive clicker with mutations, traps and puzzles.",
+      "ru": "Лёгкий интерактивный кликер с мутациями, ловушками и загадками."
+    },
+    "points": [
+      {
+        "en": "Separate platform SDK builds.",
+        "ru": "Отдельные сборки под SDK игровых платформ."
+      },
+      {
+        "en": "Development build; store approval not claimed.",
+        "ru": "Сборка в разработке; одобрение площадок не заявляется."
+      }
+    ]
+  },
+  {
+    "id": "route",
+    "title": {
+      "en": "Route & Shift Tracker",
+      "ru": "Route & Shift Tracker"
+    },
+    "cat": "tools",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "HTML · CSS · JavaScript · Maps",
+    "tag": {
+      "en": "Courier and dispatcher workflow",
+      "ru": "Рабочий процесс курьера и диспетчера"
+    },
+    "summary": {
+      "en": "A browser prototype for route planning, shift logging and role-specific views.",
+      "ru": "Браузерный прототип планирования маршрутов, учёта смен и разных ролей."
+    },
+    "points": [
+      {
+        "en": "Role-based interface and mobile-oriented workflow.",
+        "ru": "Интерфейс для нескольких ролей с ориентацией на телефон."
+      },
+      {
+        "en": "Prototype; no real operational data shown.",
+        "ru": "Прототип без публикации реальных рабочих данных."
+      }
+    ]
+  },
+  {
+    "id": "courier",
+    "title": {
+      "en": "Courier Profit",
+      "ru": "Courier Profit"
+    },
+    "cat": "tools",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "HTML · JavaScript · Local storage",
+    "tag": {
+      "en": "Courier earnings calculator",
+      "ru": "Калькулятор доходов курьера"
+    },
+    "summary": {
+      "en": "A personal workflow tool that estimates the effect of fuel and commissions on courier earnings.",
+      "ru": "Рабочий инструмент для оценки влияния топлива и комиссий на доход курьера."
+    },
+    "points": [
+      {
+        "en": "Shift, cost and earnings calculations.",
+        "ru": "Расчёты смен, затрат и заработка."
+      },
+      {
+        "en": "Private data and source remain unpublished.",
+        "ru": "Личные данные и исходный код не публикуются."
+      }
+    ]
+  },
+  {
+    "id": "civic",
+    "title": {
+      "en": "Meikin",
+      "ru": "Meikin"
+    },
+    "cat": "web",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "JavaScript · Cloudflare · Supabase · PWA",
+    "tag": {
+      "en": "Civic reporting and environmental monitoring",
+      "ru": "Городские обращения и экологический мониторинг"
+    },
+    "summary": {
+      "en": "A web app prototype exploring maps, structured reports, moderation workflows and aggregated analytics.",
+      "ru": "Прототип веб-приложения с картой, структурированными обращениями, модерацией и агрегированной аналитикой."
+    },
+    "points": [
+      {
+        "en": "Map-based reporting, moderation lifecycle, mobile-friendly PWA.",
+        "ru": "Обращения на карте, цикл модерации, мобильная PWA."
+      },
+      {
+        "en": "Staging prototype; internal links and records not published.",
+        "ru": "Прототип на тестовой среде; внутренние ссылки и записи не публикуются."
+      }
+    ]
+  },
+  {
+    "id": "analytics",
+    "title": {
+      "en": "Tizmero",
+      "ru": "Tizmero"
+    },
+    "cat": "web",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "React · TypeScript · Capacitor · Supabase",
+    "tag": {
+      "en": "Website and app revenue analytics",
+      "ru": "Аналитика доходов сайтов и приложений"
+    },
+    "summary": {
+      "en": "A modular dashboard prototype for aggregating website and application revenue data.",
+      "ru": "Модульный прототип панели для агрегирования доходов сайтов и приложений."
+    },
+    "points": [
+      {
+        "en": "Shared web and mobile UI, platform connectors and reporting.",
+        "ru": "Общий веб- и мобильный интерфейс, коннекторы и отчёты."
+      },
+      {
+        "en": "Prototype; real financial connections and results not claimed.",
+        "ru": "Прототип; реальное подключение финансовых данных и результаты не заявляются."
+      }
+    ]
+  },
+  {
+    "id": "leads",
+    "title": {
+      "en": "Lead Management Workspace",
+      "ru": "Рабочее пространство для лидов"
+    },
+    "cat": "tools",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "Web UI · CSV · Local storage",
+    "tag": {
+      "en": "Lead filtering and outreach workflow",
+      "ru": "Фильтрация лидов и работа с обращениями"
+    },
+    "summary": {
+      "en": "A private workflow prototype for organizing prospects, copying tailored drafts and tracking progress.",
+      "ru": "Закрытый прототип для организации потенциальных клиентов, подготовки текстов и отслеживания прогресса."
+    },
+    "points": [
+      {
+        "en": "Category filters, status pipeline, import/export and local storage.",
+        "ru": "Фильтры, воронка статусов, импорт/экспорт и локальное хранение."
+      },
+      {
+        "en": "No contact records, prospect names or private data published.",
+        "ru": "Контакты, названия компаний и личные данные не публикуются."
+      }
+    ]
+  },
+  {
+    "id": "paper",
+    "title": {
+      "en": "Trading Simulation Dashboard",
+      "ru": "Панель симуляции торговли"
+    },
+    "cat": "tools",
+    "status": "prototype",
+    "live": null,
+    "repo": null,
+    "img": null,
+    "stack": "JavaScript · Cloudflare Workers",
+    "tag": {
+      "en": "Paper trading and risk tracking",
+      "ru": "Учебная торговля и контроль рисков"
+    },
+    "summary": {
+      "en": "A demonstration dashboard for simulated orders and performance monitoring.",
+      "ru": "Демонстрационная панель для виртуальных сделок и наблюдения за результатами."
+    },
+    "points": [
+      {
+        "en": "Simulation only; not a brokerage or a real-money trading product.",
+        "ru": "Только симуляция; не брокер и не продукт для работы с реальными деньгами."
+      },
+      {
+        "en": "Experimentation with trade logs and scenario tracking.",
+        "ru": "Эксперимент с журналом сделок и анализом сценариев."
+      }
+    ]
+  },
+  {
+    "id": "portfolio",
+    "title": {
+      "en": "Dreadwyn Portfolio",
+      "ru": "Dreadwyn Portfolio"
+    },
+    "cat": "business",
+    "status": "live",
+    "live": "https://dreadwyn.github.io/Site/",
+    "repo": "https://github.com/Dreadwyn/Site",
+    "img": null,
+    "stack": "HTML · CSS · JavaScript · GitHub Pages",
+    "tag": {
+      "en": "Bilingual portfolio and case archive",
+      "ru": "Двуязычное портфолио и архив кейсов"
+    },
+    "summary": {
+      "en": "A bilingual case archive for websites, tools, mobile apps and prototypes.",
+      "ru": "Двуязычный архив кейсов: сайты, инструменты, Android-приложения и прототипы."
+    },
+    "points": [
+      {
+        "en": "Responsive case list, search and category filters.",
+        "ru": "Адаптивный список кейсов, поиск и фильтры категорий."
+      },
+      {
+        "en": "Static, accessible pages with an English-first presentation.",
+        "ru": "Статические доступные страницы с английской версией по умолчанию."
+      }
+    ]
+  }
+]
